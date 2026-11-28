@@ -258,7 +258,7 @@ başlayacak AOT eğitimi başlamadan yazılmaz.
 Eğitim kurumları, sertifika adları, üyelikler, seans ücreti, seans süresi,
 görüşme sıklığı, telefon ve adres — bunlar yalnızca site sahibinden geldiğinde
 yazılır. Ücretler site sahibinden (09.11.2026): 31 Aralık 2026'ya kadar yüz yüze
-4.000 TL (önceki 6.000), online 2.000 TL (önceki 4.000). Ücret sayfası 09.11.2026'dan
+4.000 TL (önceki 6.000), online 3.000 TL (önceki 4.000; online ücret 28.11.2026'da 2.000 TL'den 3.000 TL'ye güncellendi). Ücret sayfası 09.11.2026'dan
 beri index ve sitemap'te. Eski ve yeni ücret yalnız ücret sayfasında gösterilir.
 "İndirim", "kampanya", "promosyon", "ücretsiz" yazılmaz. Ücret değişirse
 `seans-ucretleri.html`, ana sayfa SSS, üç görüşme yeri sayfası ve online sayfanın SSS'si
