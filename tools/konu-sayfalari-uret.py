@@ -71,6 +71,19 @@ PSIKODINAMIK_CUMLE = ('\n      <p>Yaklaşımın kendisini <a href="/psikodinamik
 YAZAR = {"@type": "Person", "@id": f"{SITE}/#kisi", "name": "Emin Soydan", "jobTitle": "Psikolog", "url": f"{SITE}/hakkimda"}
 mevcut = {k["slug"]: k for k in KONULAR}
 
+BILGI = """
+      <h2 id="bilgi-sayfalari">Bilgi sayfaları</h2>
+      <p>Yöntemler ve görüşmeye başlamadan önce sık sorulan konular için hazırladığım sayfalar:</p>
+      <ul>
+        <li><a href="/psikodinamik-terapi-nedir">Psikodinamik terapi</a>: Bu çerçevede görüşmelerde neler olduğu ve araştırmaların ne söylediği.</li>
+        <li><a href="/aktarim-odakli-terapi-nedir">Aktarım Odaklı Terapi (TFP)</a>: Yöntemin temel fikri ve araştırma bulguları.</li>
+        <li><a href="/emdr-nedir">EMDR</a>: Görüşmelerde neler olduğu, kaç seans sürdüğü ve araştırmaların söyledikleri.</li>
+        <li><a href="/psikolog-psikiyatrist-farki">Psikolog ile psikiyatrist arasındaki fark</a>: Eğitim, yetki ve hangi durumda kime başvurulabileceği.</li>
+        <li><a href="/online-psikolog-nasil-secilir">Online psikolog seçimi</a>: Başlamadan önce sorabileceğiniz sorular.</li>
+        <li><a href="/online-terapi-etkili-mi">Online terapinin etkililiği</a>: Video görüşmeyi yüz yüze görüşmeyle karşılaştıran araştırmalar ve sınırları.</li>
+      </ul>
+"""
+
 LOKASYON = """
       <h2 id="nerede">Nerede görüşüyoruz?</h2>
       <p>
@@ -182,7 +195,7 @@ main = f'''<main id="icerik">
 
     </header>
 
-    <article class="policy">{gruplar}{LOKASYON}
+    <article class="policy">{gruplar}{BILGI}{LOKASYON}
     </article>
 
     <section class="cta-kapanis" aria-label="İletişim">
@@ -247,7 +260,7 @@ sm = KOK / "sitemap.xml"
 t = sm.read_text(encoding="utf-8")
 # Elle yazılan /hakkimda da burada durur ki sitemap yeniden yazılırken kaybolmasın;
 # sayfa değişince tarihini güncelleyin.
-for slug, oncelik, tarih in [("calisma-alanlari", "0.7", GUNCELLEME), ("hakkimda", "0.8", "2026-11-23"), ("seans-ucretleri", "0.8", "2026-11-28"), ("online-psikolog-nasil-secilir", "0.7", "2026-11-25"), ("psikodinamik-terapi-nedir", "0.7", "2026-11-24"), ("aktarim-odakli-terapi-nedir", "0.7", "2026-11-24"), ("emdr-nedir", "0.7", "2026-11-24"), ("psikolog-psikiyatrist-farki", "0.7", "2026-11-24"), ("online-terapi-etkili-mi", "0.7", "2026-11-24")] + [(k["slug"], "0.7", guncel(k)) for k in KONULAR]:
+for slug, oncelik, tarih in [("calisma-alanlari", "0.7", "2026-11-29"), ("hakkimda", "0.8", "2026-11-23"), ("seans-ucretleri", "0.8", "2026-11-28"), ("online-psikolog-nasil-secilir", "0.7", "2026-11-25"), ("psikodinamik-terapi-nedir", "0.7", "2026-11-24"), ("aktarim-odakli-terapi-nedir", "0.7", "2026-11-24"), ("emdr-nedir", "0.7", "2026-11-24"), ("psikolog-psikiyatrist-farki", "0.7", "2026-11-24"), ("online-terapi-etkili-mi", "0.7", "2026-11-24")] + [(k["slug"], "0.7", guncel(k)) for k in KONULAR]:
     loc = f"<loc>{SITE}/{slug}</loc>"
     if loc in t:
         t = re.sub(re.escape(loc) + r"\s*<lastmod>[^<]*", f"{loc}\n    <lastmod>{tarih}", t)
