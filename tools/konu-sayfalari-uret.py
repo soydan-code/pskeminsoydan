@@ -245,7 +245,7 @@ def madde(m):
 
 
 for ad in ["psikolog-macka-nisantasi-besiktas", "psikolog-kadikoy-suadiye",
-           "psikolog-umraniye-cekmekoy-sancaktepe", "online-terapi", "cekmekoy-psikolog", "sancaktepe-psikolog"]:
+           "psikolog-umraniye-cekmekoy-sancaktepe", "online-terapi", "cekmekoy-psikolog", "sancaktepe-psikolog", "uskudar-psikolog"]:
     yol = KOK / f"{ad}.html"
     s = yol.read_text(encoding="utf-8")
     yeni = re.sub(r'(<ul class="konu-liste">)(.*?)(</ul>)',
@@ -260,7 +260,7 @@ sm = KOK / "sitemap.xml"
 t = sm.read_text(encoding="utf-8")
 # Elle yazılan /hakkimda da burada durur ki sitemap yeniden yazılırken kaybolmasın;
 # sayfa değişince tarihini güncelleyin.
-for slug, oncelik, tarih in [("calisma-alanlari", "0.7", "2026-11-29"), ("hakkimda", "0.8", "2026-11-23"), ("seans-ucretleri", "0.8", "2026-11-28"), ("online-psikolog-nasil-secilir", "0.7", "2026-11-25"), ("psikodinamik-terapi-nedir", "0.7", "2026-11-24"), ("aktarim-odakli-terapi-nedir", "0.7", "2026-11-24"), ("emdr-nedir", "0.7", "2026-11-24"), ("psikolog-psikiyatrist-farki", "0.7", "2026-11-24"), ("online-terapi-etkili-mi", "0.7", "2026-11-24"), ("cekmekoy-psikolog", "0.7", "2026-12-04"), ("sancaktepe-psikolog", "0.7", "2026-12-04")] + [(k["slug"], "0.7", guncel(k)) for k in KONULAR]:
+for slug, oncelik, tarih in [("calisma-alanlari", "0.7", "2026-11-29"), ("hakkimda", "0.8", "2026-11-23"), ("seans-ucretleri", "0.8", "2026-11-28"), ("online-psikolog-nasil-secilir", "0.7", "2026-11-25"), ("psikodinamik-terapi-nedir", "0.7", "2026-11-24"), ("aktarim-odakli-terapi-nedir", "0.7", "2026-11-24"), ("emdr-nedir", "0.7", "2026-11-24"), ("psikolog-psikiyatrist-farki", "0.7", "2026-11-24"), ("online-terapi-etkili-mi", "0.7", "2026-11-24"), ("cekmekoy-psikolog", "0.7", "2026-12-04"), ("sancaktepe-psikolog", "0.7", "2026-12-04"), ("uskudar-psikolog", "0.7", "2026-12-04")] + [(k["slug"], "0.7", guncel(k)) for k in KONULAR]:
     loc = f"<loc>{SITE}/{slug}</loc>"
     if loc in t:
         t = re.sub(re.escape(loc) + r"\s*<lastmod>[^<]*", f"{loc}\n    <lastmod>{tarih}", t)
