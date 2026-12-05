@@ -117,8 +117,12 @@ motorları için görsel alt metni tek başına zayıf bir sinyal.
 ### Site sahibinin kararları (30.10.2026)
 
 - Ana sayfa H1'i ("Sözün, ilişkinin ve kendiliğin izinde") olduğu gibi kalır.
-- Ana sayfa title'ı değişmez. Nişantaşı sayfasıyla aynı aramayı hedeflemesi
-  Search Console'da izleniyor; sonuç gelmeden title'lara dokunulmaz.
+- Ana sayfa title'ı (5.12.2026, cbebe13): "Psikolog Emin Soydan | Ümraniye,
+  Nişantaşı, Kadıköy ve Online". Sitenin konum odağı Ümraniye'dir; ana sayfa
+  marka ağırlıklı kalır ve "ümraniye psikolog" aramasını hedeflemez (bu aramanın
+  hedefi Ümraniye sayfasıdır). Nişantaşı ve Suadiye görüşme yeri olarak kalır;
+  onların sayfa adresleri ve /nisantasi-* konu sayfalarının adresleri değişmez.
+  Title'lar site sahibinin açık talimatı olmadan değiştirilmez.
 - Kapı numaraları Ayla Algan Sk. No: 22 ve Alemdağ Cd. No: 466; sitedeki
   metinler doğrudur.
 - Site sahibi TPD üyesi değildir. TPD'den ya da mesleki üyelikten söz
