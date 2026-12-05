@@ -12,7 +12,7 @@ Kaynaklar yalnız köklü kurumlar ve hakemli yayınlar.
 GUNCELLEME = "2026-10-29"
 # Konu sayfalarının ortak son güncelleme tarihi (görünen tarih, dateModified ve sitemap lastmod):
 # tüm konu sayfalarına psikodinamik terapi bağlantısı eklendiği gün.
-KONU_GUNCELLEME = "2026-11-23"
+KONU_GUNCELLEME = "2026-12-05"
 
 K_WHO_DEP = ("Dünya Sağlık Örgütü (WHO), Depressive disorder (depression) bilgi notu",
              "https://www.who.int/news-room/fact-sheets/detail/depression")
@@ -345,8 +345,8 @@ KONULAR = [
       <h2 id="nerede">İstanbul'da nerede görüşüyoruz?</h2>
       <p>
         Yüz yüze görüşmeler İstanbul'da üç yerde yapılıyor:
-        <a href="/psikolog-umraniye-cekmekoy-sancaktepe">Ümraniye / Çarşı</a>
-        (M5 Çarşı durağının karşısı), <a href="/psikolog-macka-nisantasi-besiktas">Nişantaşı</a>
+        <a href="/psikolog-umraniye-cekmekoy-sancaktepe">Ümraniye / Çakmak</a>
+        (M5 Çakmak durağının karşısı), <a href="/psikolog-macka-nisantasi-besiktas">Nişantaşı</a>
         (Osmanbey M2 durağına yürüme mesafesi) ve
         <a href="/psikolog-kadikoy-suadiye">Kadıköy / Suadiye</a> (Ayşekadın M8
         durağına yürüme mesafesi). İstanbul dışındaysanız ya da dışarı çıkmak
@@ -1343,7 +1343,7 @@ KONULAR = [
   ilgili=["nisantasi-travma-sonrasi-stres", "nisantasi-borderline-kisilik", "nisantasi-narsisistik-kisilik", "nisantasi-ofke-kontrolu", "nisantasi-cinsel-islev-problemleri"],
  ),
  dict(
-  slug="nisantasi-travma-sonrasi-stres", yayin="2026-10-30", guncelleme="2026-11-24", grup="travma", ad="Travma sonrası stres (TSSB)", tema_karti="Travma ve TSSB",
+  slug="nisantasi-travma-sonrasi-stres", yayin="2026-10-30", guncelleme="2026-12-05", grup="travma", ad="Travma sonrası stres (TSSB)", tema_karti="Travma ve TSSB",
   title="Travma Sonrası Stres Bozukluğu (TSSB) | Nişantaşı Psikolog",
   desc="Nişantaşı'nda travma sonrası stres bozukluğu (TSSB) için yüz yüze ve online psikolojik destek. Belirtiler, psikodinamik çerçeve ve EMDR'nin yeri.",
   h1="Travma Sonrası Stres Bozukluğu (TSSB): Nişantaşı'nda Psikolojik Destek",
@@ -1472,7 +1472,7 @@ KONULAR = [
   ilgili=["nisantasi-saglik-anksiyetesi", "nisantasi-yaygin-anksiyete", "nisantasi-panik-atak", "nisantasi-ozgul-fobiler", "nisantasi-travma-sonrasi-stres"],
  ),
  dict(
-  slug="nisantasi-borderline-kisilik", yayin="2026-10-30", guncelleme="2026-11-24", grup="travma", ad="Borderline (sınırda) kişilik", tema_karti="Borderline kişilik",
+  slug="nisantasi-borderline-kisilik", yayin="2026-10-30", guncelleme="2026-12-05", grup="travma", ad="Borderline (sınırda) kişilik", tema_karti="Borderline kişilik",
   title="Borderline (Sınırda) Kişilik Bozukluğu | Nişantaşı Psikolog",
   desc="Nişantaşı'nda borderline (sınırda) kişilik örüntüleri için yüz yüze ve online psikolojik destek. Duygusal dalgalanmalar, ilişkiler ve Aktarım Odaklı Terapi.",
   h1="Borderline (Sınırda) Kişilik Bozukluğu: Nişantaşı'nda Psikolojik Destek",

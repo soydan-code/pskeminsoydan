@@ -90,7 +90,7 @@ LOKASYON = """
         Yüz yüze görüşmeler <a href="/psikolog-macka-nisantasi-besiktas">Nişantaşı'nda</a>,
         Osmanbey (M2) metrosuna yürüme mesafesindeki görüşme odasında yapılıyor.
         Anadolu yakasındaysanız <a href="/psikolog-kadikoy-suadiye">Kadıköy / Suadiye</a>
-        ya da <a href="/psikolog-umraniye-cekmekoy-sancaktepe">Ümraniye / Çarşı (M5)</a>
+        ya da <a href="/psikolog-umraniye-cekmekoy-sancaktepe">Ümraniye / Çakmak (M5)</a>
         seçenekleri de var; dilerseniz <a href="/online-terapi">online</a> da
         sürdürebiliriz. Ücretler için <a href="/seans-ucretleri">seans ücretleri</a>
         sayfasına bakabilirsiniz.
@@ -260,7 +260,7 @@ sm = KOK / "sitemap.xml"
 t = sm.read_text(encoding="utf-8")
 # Elle yazılan /hakkimda da burada durur ki sitemap yeniden yazılırken kaybolmasın;
 # sayfa değişince tarihini güncelleyin.
-for slug, oncelik, tarih in [("calisma-alanlari", "0.7", "2026-11-29"), ("hakkimda", "0.8", "2026-11-23"), ("seans-ucretleri", "0.8", "2026-11-28"), ("online-psikolog-nasil-secilir", "0.7", "2026-11-25"), ("psikodinamik-terapi-nedir", "0.7", "2026-11-24"), ("aktarim-odakli-terapi-nedir", "0.7", "2026-11-24"), ("emdr-nedir", "0.7", "2026-11-24"), ("psikolog-psikiyatrist-farki", "0.7", "2026-11-24"), ("online-terapi-etkili-mi", "0.7", "2026-11-24"), ("cekmekoy-psikolog", "0.7", "2026-12-04"), ("sancaktepe-psikolog", "0.7", "2026-12-04"), ("uskudar-psikolog", "0.7", "2026-12-04")] + [(k["slug"], "0.7", guncel(k)) for k in KONULAR]:
+for slug, oncelik, tarih in [("calisma-alanlari", "0.7", "2026-12-05"), ("hakkimda", "0.8", "2026-12-05"), ("seans-ucretleri", "0.8", "2026-12-05"), ("online-psikolog-nasil-secilir", "0.7", "2026-12-05"), ("psikodinamik-terapi-nedir", "0.7", "2026-12-05"), ("aktarim-odakli-terapi-nedir", "0.7", "2026-12-05"), ("emdr-nedir", "0.7", "2026-12-05"), ("psikolog-psikiyatrist-farki", "0.7", "2026-12-05"), ("online-terapi-etkili-mi", "0.7", "2026-12-05"), ("cekmekoy-psikolog", "0.7", "2026-12-05"), ("sancaktepe-psikolog", "0.7", "2026-12-05"), ("uskudar-psikolog", "0.7", "2026-12-05")] + [(k["slug"], "0.7", guncel(k)) for k in KONULAR]:
     loc = f"<loc>{SITE}/{slug}</loc>"
     if loc in t:
         t = re.sub(re.escape(loc) + r"\s*<lastmod>[^<]*", f"{loc}\n    <lastmod>{tarih}", t)
