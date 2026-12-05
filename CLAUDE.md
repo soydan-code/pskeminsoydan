@@ -27,8 +27,12 @@ servis eder.
   içerik `tools/konular.py`'de durur, sayfalar `python3 tools/konu-sayfalari-uret.py`
   ile üretilir (görünen SSS ile FAQPage şeması aynı veriden çıkar, sitemap de
   güncellenir). Kurallar: başlık/H1'de aranan ad, metinde teşhis ya da "tedavi"
-  dili yok, istatistik yok, her sayfada köklü kaynaklar (WHO, NIMH, NICE, APA,
-  hakemli yayın) ve yazar/tarih satırı. İlgili konu bağlantıları yalnız yayımlanmış
+  dili yok, her sayfada köklü kaynaklar (WHO, NIMH, NICE, APA, hakemli yayın) ve
+  yazar/tarih satırı. İstatistik ve araştırma rakamı yalnız doğrulanmış birincil
+  kaynaktan (DSÖ, NIMH, NICE gibi kurumlar ya da DOI'li hakemli yayın) alınır,
+  metinde kaynağa atıfla yazılır ve sayfanın Kaynaklar listesinde DOI ya da resmî
+  bağlantıyla yer alır. Kaynağı gösterilemeyen rakam yazılmaz; rakamlar sonuç
+  vaadi gibi sunulmaz. İlgili konu bağlantıları yalnız yayımlanmış
   sayfalara verilir; metin içinde yayımlanmamış bir konuya verilen bağlantı
   üretimde düz yazıya döner. Sayfa adresleri Türkçe karaktersiz.
   Bir konunun `tema_karti` alanı ana sayfadaki tema kartının başlığıyla eşleşirse
