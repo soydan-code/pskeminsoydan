@@ -135,7 +135,7 @@ for k in KONULAR:
       <p class="yazar">Yazan: <a href="/hakkimda">Psikolog Emin Soydan</a> &middot; Son güncelleme: <time datetime="{guncel(k)}">{tarih_yazi(guncel(k))}</time></p>
     </header>
 
-    <article class="policy">{bolumler}{LOKASYON}
+    <article class="policy">{bolumler}{k.get("lokasyon", LOKASYON)}
     </article>
 
     <section id="sss" aria-labelledby="sss-baslik">

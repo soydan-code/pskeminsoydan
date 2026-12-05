@@ -230,12 +230,21 @@ KONULAR = [
   ilgili=["nisantasi-mevsimsel-depresyon", "nisantasi-dogum-sonrasi-depresyon", "nisantasi-yas-ve-kayip", "nisantasi-tukenmislik-sendromu", "nisantasi-tikanircasina-yeme"],
  ),
  dict(
-  slug="nisantasi-anksiyete", yayin="2026-10-29", grup="kaygi", ad="Anksiyete ve kaygı", tema_karti="Kaygı ve panik",
-  title="Anksiyete ve Kaygı Psikoloğu Nişantaşı | Psikolog Emin Soydan",
-  desc="Nişantaşı'nda anksiyete ve kaygı için yüz yüze ve online psikolojik destek. Kaygının bedende ve zihinde nasıl yaşandığı, ne zaman destek alınmalı ve süreç.",
-  h1="Nişantaşı'nda Anksiyete ve Kaygı İçin Psikolojik Destek",
-  giris="Kalbin hızlandığı, zihnin bir türlü susmadığı, gelmemiş felaketlerin şimdiden yaşandığı anlar... Kaygı herkesin tanıdığı bir duygudur; ama kimi zaman hayatın direksiyonuna geçer. Nişantaşı'ndaki görüşme odasında kaygının size ne anlatmaya çalıştığını birlikte dinliyoruz.",
+  slug="nisantasi-anksiyete", yayin="2026-10-29", guncelleme="2026-12-05", grup="kaygi", ad="Anksiyete ve kaygı", tema_karti="Kaygı ve panik",
+  title="Anksiyete (Kaygı) için Psikolog İstanbul | Emin Soydan",
+  desc="Anksiyete nedir, bedende ve zihinde nasıl yaşanır, ne zaman destek alınmalı? İstanbul'da (Ümraniye, Nişantaşı, Kadıköy) yüz yüze ve online psikolojik destek.",
+  h1="İstanbul'da Anksiyete ve Kaygı İçin Psikolojik Destek",
+  giris="Kalbin hızlandığı, zihnin bir türlü susmadığı, gelmemiş felaketlerin şimdiden yaşandığı anlar... Kaygı herkesin tanıdığı bir duygudur; ama kimi zaman hayatın direksiyonuna geçer. Görüşmelerde kaygının size ne anlatmaya çalıştığını birlikte dinliyoruz.",
   bolumler=[
+   ("Anksiyete nedir?", """
+      <p>Anksiyete (kaygı), belirsiz ya da tehdit edici görünen bir duruma karşı zihnin
+      ve bedenin verdiği endişe, gerginlik ve tetikte olma tepkisidir. Herkesin
+      yaşadığı, çoğu zaman koruyucu bir duygudur. Gerçek tehlikeyle orantısız biçimde
+      yoğunlaştığında, uzun süre geçmediğinde ve işi, ilişkileri ya da uykuyu
+      kısıtladığında anksiyete bozukluğu olarak ele alınır.</p>
+      <p>Dünya Sağlık Örgütü'ne göre anksiyete bozuklukları dünyada en sık görülen
+      ruhsal sorunlardır: 2023'te yaklaşık 470 milyon kişiyi etkiledi. Bu kişilerin
+      ancak dörtte biri kadarı destek alabiliyor. Kadınlarda daha sık görülür.</p>"""),
    ("Kaygı ne zaman bir yüke dönüşür?", """
       <p>Kaygı, bizi tehlikeye karşı hazırlayan doğal bir alarm sistemidir. Bir
       sınavdan önce, önemli bir görüşmede ya da belirsizlik karşısında hissedilen
@@ -245,7 +254,7 @@ KONULAR = [
       değil, bir aile olarak ele alır. <a href="/nisantasi-yaygin-anksiyete">Yaygın
       anksiyete</a>, panik atak, sosyal kaygı, agorafobi ve belirli fobiler bu ailenin
       farklı yüzleridir.</p>"""),
-   ("Kaygı bedende ve zihinde nasıl yaşanır?", """
+   ("Anksiyete belirtileri: bedende ve zihinde", """
       <p>Bedende:</p>
       <ul>
         <li>Çarpıntı, nefesin daraldığı hissi</li>
@@ -289,6 +298,19 @@ KONULAR = [
       <p>Aramızda kurulan ilişki de bu çalışmanın bir parçasıdır. Kaygınızın seans
       odasında nasıl dolaştığını "şimdi ve burada" birlikte görmek, hayatınızın başka
       alanlarında neler olduğunu anlamaya yardım eder.</p>"""),
+   ("Psikodinamik terapi anksiyetede işe yarar mı?", """
+      <p>Araştırmalar bu soruya temkinli ama olumlu bir cevap veriyor. 14 randomize
+      kontrollü çalışmayı (1.073 kişi) bir araya getiren bir meta-analizde psikodinamik
+      terapi kontrol koşullarından anlamlı ölçüde daha etkili, karşılaştırıldığı diğer
+      etkin yöntemlerle benzer bulundu (Keefe ve ark., 2014).</p>
+      <p>Sosyal kaygı üzerine 495 kişiyle yapılan çok merkezli bir çalışmada hem
+      psikodinamik terapi hem bilişsel davranışçı terapi bekleme listesinden belirgin
+      biçimde daha iyi sonuç verdi; belirtilerin tamamen geçme oranında bilişsel
+      davranışçı terapinin küçük bir üstünlüğü vardı (Leichsenring ve ark., 2013).
+      Panik için geliştirilen panik odaklı psikodinamik terapi de küçük bir randomize
+      çalışmada umut verici sonuçlar gösterdi (Milrod ve ark., 2007).</p>
+      <p>Bu bulgular ortalamaları gösterir; kimin hangi yöntemden yararlanacağı kişiden
+      kişiye değişir. Size uygun yolu ilk görüşmelerde birlikte düşünürüz.</p>"""),
    ("Ne zaman destek almalı?", """
       <p>Kaygı işinizi, ilişkilerinizi, uykunuzu ya da sevdiğiniz şeyleri
       yapabilmenizi kısıtlıyorsa, bazı yerlere gitmekten ya da bazı insanlarla
@@ -312,8 +334,26 @@ KONULAR = [
     "Hazırlanmanız gereken bir şey yok. Aklınıza gelenle başlayabiliriz; nereden başlayacağımızı birlikte buluruz."),
    ("Online görüşebilir miyiz?",
     "Evet. Online görüşmeler yüz yüze görüşmelerle aynı süre ve sıklıkta yapılır. Dışarı çıkmanın zorlaştığı dönemlerde sürekliliği korumaya da yardım eder."),
+   ("Anksiyete için psikologa mı, psikiyatriste mi başvurmalıyım?",
+    "İkisi birbirinin alternatifi değildir. Psikolog görüşmelerle psikolojik destek verir; ilaç gerekip gerekmediğini psikiyatri hekimi değerlendirir. Belirtiler çok yoğunsa, uyku ve iştah ciddi biçimde bozulduysa ya da kendinize zarar verme düşünceleri varsa önce bir psikiyatriste başvurmanızı öneririm; acil durumda 112'yi arayın. Farkı <a href=\"/psikolog-psikiyatrist-farki\">ayrı bir sayfada</a> anlattım."),
   ],
-  kaynaklar=[K_WHO_ANX, K_NIMH_ANX, K_NICE_ANX, K_SHEDLER],
+  kaynaklar=[K_WHO_ANX, K_NIMH_ANX, K_NICE_ANX, K_SHEDLER,
+   ("Keefe, J. R., McCarthy, K. S., Dinger, U. ve ark. (2014). A meta-analytic review of psychodynamic therapies for anxiety disorders. Clinical Psychology Review, 34(4), 309-323", "https://doi.org/10.1016/j.cpr.2014.03.004"),
+   ("Leichsenring, F., Salzer, S., Beutel, M. E. ve ark. (2013). Psychodynamic therapy and cognitive-behavioral therapy in social anxiety disorder: A multicenter randomized controlled trial. American Journal of Psychiatry, 170(7), 759-767", "https://doi.org/10.1176/appi.ajp.2013.12081125"),
+   ("Milrod, B., Leon, A. C., Busch, F. ve ark. (2007). A randomized controlled clinical trial of psychoanalytic psychotherapy for panic disorder. American Journal of Psychiatry, 164(2), 265-272", "https://doi.org/10.1176/ajp.2007.164.2.265")],
+  lokasyon="""
+      <h2 id="nerede">İstanbul'da nerede görüşüyoruz?</h2>
+      <p>
+        Yüz yüze görüşmeler İstanbul'da üç yerde yapılıyor:
+        <a href="/psikolog-umraniye-cekmekoy-sancaktepe">Ümraniye / Çarşı</a>
+        (M5 Çarşı durağının karşısı), <a href="/psikolog-macka-nisantasi-besiktas">Nişantaşı</a>
+        (Osmanbey M2 durağına yürüme mesafesi) ve
+        <a href="/psikolog-kadikoy-suadiye">Kadıköy / Suadiye</a> (Ayşekadın M8
+        durağına yürüme mesafesi). İstanbul dışındaysanız ya da dışarı çıkmak
+        zorlaştıysa görüşmeleri <a href="/online-terapi">online</a> sürdürebiliriz.
+        Ücretler için <a href="/seans-ucretleri">seans ücretleri</a> sayfasına
+        bakabilirsiniz.
+      </p>""",
   ilgili=["nisantasi-yaygin-anksiyete", "nisantasi-panik-atak", "nisantasi-sosyal-fobi", "nisantasi-gelecek-kaygisi", "nisantasi-sosyal-medya-bagimliligi"],
  ),
  dict(
