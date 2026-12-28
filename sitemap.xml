@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.metapsikoloji.tr/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -50,37 +50,37 @@
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/hakkimda</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/psikolog-macka-nisantasi-besiktas</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/psikolog-kadikoy-suadiye</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/online-terapi</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/psikolog-umraniye-cekmekoy-sancaktepe</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/calisma-alanlari</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -206,13 +206,13 @@
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/nisantasi-narsisistik-kisilik</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/nisantasi-ofke-kontrolu</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -236,13 +236,13 @@
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/nisantasi-cinsel-islev-problemleri</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/nisantasi-iliski-problemleri</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -272,20 +272,26 @@
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/cekmekoy-psikolog</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/sancaktepe-psikolog</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.metapsikoloji.tr/uskudar-psikolog</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.metapsikoloji.tr/cift-terapisi</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

@@ -1540,7 +1540,7 @@ KONULAR = [
   ilgili=["nisantasi-cocukluk-travmalari", "nisantasi-narsisistik-kisilik", "nisantasi-iliski-problemleri", "nisantasi-ofke-kontrolu", "nisantasi-kimlik-ve-kendilik"],
  ),
  dict(
-  slug="nisantasi-narsisistik-kisilik", yayin="2026-10-30", grup="travma", ad="Narsisistik kişilik",
+  slug="nisantasi-narsisistik-kisilik", yayin="2026-10-30", guncelleme="2026-12-28", grup="travma", ad="Narsisistik kişilik",
   title="Narsisistik Kişilik Bozukluğu | Nişantaşı Psikolog Emin Soydan",
   desc="Nişantaşı'nda narsisistik kişilik örüntüleri ve narsisistik ilişkilerden etkilenenler için yüz yüze ve online psikolojik destek.",
   h1="Narsisistik Kişilik Bozukluğu: Nişantaşı'nda Psikolojik Destek",
@@ -1594,7 +1594,7 @@ KONULAR = [
    ("Narsisistik kişilik değişebilir mi?",
     "Kişi bu örüntüyü fark edip üzerinde çalışmak istediğinde psikoterapi anlamlı değişimler sağlayabilir. Bu süreç zaman ve sabır gerektirir."),
    ("Çift terapisi yapıyor musunuz?",
-    "Hayır. Yalnızca bireysel çalışıyorum. İlişkiyle ilgili zorlukları bireysel görüşmelerde ele alırız."),
+    'Evet, ayrıntılar <a href="/cift-terapisi">çift terapisi</a> sayfasında. Bireysel olarak görüştüğüm danışanlarla ve partnerleriyle ise çift görüşmesi yapmıyorum.'),
    ("Online görüşebilir miyiz?",
     "Evet. Online görüşmeler yüz yüze görüşmelerle aynı süre ve sıklıkta yapılır."),
   ],
@@ -1602,7 +1602,7 @@ KONULAR = [
   ilgili=["nisantasi-borderline-kisilik", "nisantasi-iliski-problemleri", "nisantasi-kimlik-ve-kendilik", "nisantasi-cocukluk-travmalari", "nisantasi-ofke-kontrolu"],
  ),
  dict(
-  slug="nisantasi-ofke-kontrolu", yayin="2026-10-30", grup="travma", ad="Öfke kontrolü", tema_karti="Öfke ve suçluluk",
+  slug="nisantasi-ofke-kontrolu", yayin="2026-10-30", guncelleme="2026-12-28", grup="travma", ad="Öfke kontrolü", tema_karti="Öfke ve suçluluk",
   title="Öfke Kontrol Sorunları | Nişantaşı Psikolog Emin Soydan",
   desc="Nişantaşı'nda öfke kontrol sorunları ve öfke patlamaları için yüz yüze ve online psikolojik destek. Öfkenin ardındaki duygular, suçluluk ve süreç.",
   h1="Öfke Kontrolü: Nişantaşı'nda Psikolojik Destek",
@@ -1657,7 +1657,7 @@ KONULAR = [
    ("Öfke ile suçluluk neden birlikte geliyor?",
     "Öfke patlamaları çoğu zaman ardından pişmanlık ve suçluluk getirir; öfkeyi hiç ifade edememek ise onun suçluluk ya da çökkünlük olarak kişinin kendisine dönmesine yol açabilir. Psikoterapide bu döngüyü birlikte anlamaya çalışırız."),
    ("Partnerim öfkemden şikâyetçi, birlikte gelebilir miyiz?",
-    "Çift terapisi yapmıyorum; görüşmeler bireysel olarak yürütülür. Öfkenizin ilişkilerinizdeki yerini bireysel görüşmelerde ele alırız."),
+    'Evet, çift görüşmesi için birlikte başvurabilirsiniz; ayrıntılar <a href="/cift-terapisi">çift terapisi</a> sayfasında. Bireysel görüşmelerimize başladıysak aynı süreçte çift görüşmesi yapmıyorum; bu durumda sizi başka bir meslektaşıma yönlendirebilirim.'),
    ("Online görüşebilir miyiz?",
     "Evet. Online görüşmeler yüz yüze görüşmelerle aynı süre ve sıklıkta yapılır."),
   ],
@@ -1858,7 +1858,7 @@ KONULAR = [
   ilgili=["nisantasi-ergenlik-donemi", "nisantasi-kimlik-ve-kendilik", "nisantasi-cinsel-islev-problemleri", "nisantasi-iliski-problemleri", "nisantasi-kronik-stres"],
  ),
  dict(
-  slug="nisantasi-cinsel-islev-problemleri", yayin="2026-10-30", grup="kimlik", ad="Cinsel işlev problemleri", tema_karti="Cinsel işlev problemleri",
+  slug="nisantasi-cinsel-islev-problemleri", yayin="2026-10-30", guncelleme="2026-12-28", grup="kimlik", ad="Cinsel işlev problemleri", tema_karti="Cinsel işlev problemleri",
   title="Cinsel İşlev Problemleri | Nişantaşı Psikolog Emin Soydan",
   desc="Nişantaşı'nda cinsel işlev problemlerinin psikolojik boyutu için yüz yüze ve online destek. İstek, performans kaygısı ve tıbbi değerlendirmenin yeri.",
   h1="Cinsel İşlev Problemleri: Nişantaşı'nda Psikolojik Destek",
@@ -1915,7 +1915,7 @@ KONULAR = [
    ("Önce doktora mı gitmeliyim?",
     "Evet, bedensel nedenlerin değerlendirilmesi için ürolog, jinekolog ya da ilgili uzman hekime başvurmanızı öneririm. Psikolojik çalışma bu değerlendirmenin yerine geçmez, onunla birlikte yürütülür."),
    ("Partnerimle birlikte gelebilir miyiz?",
-    "Çift terapisi yapmıyorum; görüşmeler bireysel olarak yürütülür. İlişkinizdeki zorlukları bireysel görüşmelerde ele alabiliriz."),
+    'Evet, çift görüşmesi için birlikte başvurabilirsiniz; ayrıntılar <a href="/cift-terapisi">çift terapisi</a> sayfasında. Bireysel görüşmelerimize başladıysak aynı süreçte çift görüşmesi yapmıyorum; bu durumda sizi başka bir meslektaşıma yönlendirebilirim.'),
    ("Bu konuyu konuşmaktan utanıyorum.",
     "Bu çok anlaşılır. Cinsel zorluklar yaygındır ve seans odasında yargılanmadan konuşulabilir. Kendi hızınızda, hazır olduğunuz kadarını anlatabilirsiniz."),
    ("Online görüşebilir miyiz?",
@@ -1925,15 +1925,16 @@ KONULAR = [
   ilgili=["nisantasi-iliski-problemleri", "nisantasi-cinsel-kimlik-ve-yonelim", "nisantasi-performans-anksiyetesi", "nisantasi-cocukluk-travmalari", "nisantasi-depresyon"],
  ),
  dict(
-  slug="nisantasi-iliski-problemleri", yayin="2026-10-30", grup="kimlik", ad="İlişki problemleri", tema_karti="İlişkiler ve bağlanma",
+  slug="nisantasi-iliski-problemleri", yayin="2026-10-30", guncelleme="2026-12-28", grup="kimlik", ad="İlişki problemleri", tema_karti="İlişkiler ve bağlanma",
   title="İlişki Problemleri | Nişantaşı Psikolog Emin Soydan",
   desc="Nişantaşı'nda ilişki problemleri, bağlanma ve tekrar eden ilişki örüntüleri için bireysel yüz yüze ve online psikolojik destek.",
   h1="İlişki Problemleri: Nişantaşı'nda Bireysel Psikolojik Destek",
   giris="Neden hep benzer insanlarla, benzer biçimde sonlanan ilişkiler yaşıyorum? Yakınlaşınca neden kaçıyorum, ya da neden bu kadar kaybetmekten korkuyorum? İlişkilerdeki zorluklar çoğu zaman yalnızca karşımızdaki kişiyle değil, kendi iç dünyamızla da ilgilidir. Bu soruları bireysel çalışmada birlikte düşünüyoruz.",
   bolumler=[
-   ("Bireysel çalışma, çift terapisi değil", """
-      <p>Baştan belirtmek isterim: Çift terapisi yapmıyorum. Bu sayfa, ilişkilerdeki
-      zorlukları <strong>kendi payınızdan</strong> ele almak isteyenler için. İlişkiniz
+   ("Bireysel çalışma mı, çift terapisi mi?", """
+      <p>Bu sayfa, ilişkilerdeki zorlukları <strong>kendi payınızdan</strong> ele almak
+      isteyenler için. Partnerinizle birlikte gelmek istiyorsanız
+      <a href="/cift-terapisi">çift terapisi</a> sayfasına bakabilirsiniz. İlişkiniz
       sürüyor olabilir, bitmiş olabilir ya da henüz bir ilişki kuramıyor
       olabilirsiniz; her durumda bireysel çalışma, ilişkilerdeki örüntülerinizi
       anlamak için güçlü bir alan açar.</p>"""),
@@ -1976,7 +1977,7 @@ KONULAR = [
   ],
   sss=[
    ("Partnerimle birlikte gelebilir miyiz?",
-    "Hayır, çift terapisi yapmıyorum; görüşmeler bireysel olarak yürütülür. İlişkinizdeki zorlukları kendi payınızdan ele almak için bireysel çalışma güçlü bir alan açar."),
+    'Evet, çift görüşmesi için birlikte başvurabilirsiniz; ayrıntılar <a href="/cift-terapisi">çift terapisi</a> sayfasında. Bireysel görüşmelerimize başladıysak aynı süreçte çift görüşmesi yapmıyorum; bu durumda sizi başka bir meslektaşıma yönlendirebilirim.'),
    ("Neden hep benzer ilişkiler yaşıyorum?",
     "Erken dönemde öğrenilen ilişki biçimleri, farkında olmadan sonraki ilişkilerde tekrarlanabilir. Psikoterapide bu örüntüleri fark etmek ve onlardan farklı seçimler yapabilmek için alan açarız."),
    ("Şu an bir ilişkim yok, yine de bu konuda çalışabilir miyiz?",

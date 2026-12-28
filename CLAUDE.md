@@ -16,6 +16,7 @@ servis eder.
   (23.10.2026; 29.10.2026'dan beri açık adresiyle), `hakkimda.html` (01.11.2026). Her birinde başlığın hemen altında ve
   sayfa sonunda `.cta-satir` (Hemen Ara + WhatsApp) var; telefonda "Hemen Ara" ilk ekranda
   kalmalı. Unvan yalnızca "Psikolog"; "Uzman/Klinik Psikolog" yazılmaz.
+- `cift-terapisi.html`: Hizmet sayfası (28.12.2026), elle yazıldı; metin site sahibinin onayıyla. Çift ücretleri yalnız burada yazılır.
 - `online-psikolog-nasil-secilir.html` — Bilgi sayfası (09.11.2026), elle yazıldı; metin site sahibinin
   onayıyla; online-terapi.html'den bağlantı 23.11.2026'da eklendi.
 - `psikodinamik-terapi-nedir.html` — Bilgi sayfası (23.11.2026), elle yazıldı; metin site sahibinin onayıyla.
@@ -229,7 +230,7 @@ Site sahibi: 2019'da mezun, 7 yılı aşkın klinik deneyim ve 5.000+ seans saat
 psikoterapist. 3,5 yılı aşan psikanalitik/psikodinamik formasyon. Yapay zekânın
 girişimciler üzerindeki psikolojik etkileri üzerine tezli yüksek lisans sürüyor.
 14 yaş üzeri ergenler ve yetişkinlerle **bireysel** dinamik psikoterapi yürütüyor —
-çift ve aile çalışması yapmıyor, çocuk danışan kabul etmiyor.
+ayrıca yetişkin çiftlerle görüşüyor; aile görüşmesi yapmıyor, çocuk danışan kabul etmiyor.
 
 EMDR eğitimi var. Bu yöntem **ana çerçeve değil**: ağırlıklı olarak travma ve
 TSSB çalışmalarında, ayrıca vakanın uygun olduğu durumlarda danışan talebiyle
@@ -260,7 +261,11 @@ almaz.
 ## Uydurulmayacak bilgiler
 
 Eğitim bilgileri site sahibinden geldi (01.11.2026), tek kaynak hakkimda.html.
-Çift çalışması yapılmaz; Anka deneyiminde çift terapisi yazılmaz. Kasım 2026'da
+Çift görüşmesi yapılır (site sahibi, 28.12.2026), tek kaynak cift-terapisi.html.
+Aile görüşmesi yapılmaz. "Aile danışmanlığı" ve "çift terapisti" yazılmaz. Çift
+ücretleri 1 Ocak 2027'den Temmuz 2027'ye kadar: 50 dk online 4.500, yüz yüze
+6.000 TL; 90 dk online 7.000, yüz yüze 10.000 TL.
+Anka deneyiminde çift terapisi yazılmaz. Kasım 2026'da
 başlayacak AOT eğitimi başlamadan yazılmaz.
 
 Eğitim kurumları, sertifika adları, üyelikler, seans ücreti, seans süresi,

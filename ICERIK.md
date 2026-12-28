@@ -54,12 +54,15 @@ eklenmeyenler** ve sebepleri:
 
 - **Bütüncül psikoterapi** — site sahibinin kararıyla çıkarıldı; odak
   "psikodinamik psikoterapi".
-- **İlişki terapisi** — çift çalışması yapılmıyor. İlişkiler yalnızca bireysel
-  çalışma teması olarak geçiyor.
 - **"tedavi" ifadeleri** — psikolog unvanıyla "tedavi" iddiası hukuken riskli.
   "Psikolojik destek / çalışma" tercih edildi.
 - **Yönetici** — hangi hizmete karşılık geldiği belirsiz, site sahibine soruldu,
   yanıt bekleniyor.
+
+Çift görüşmesi yapılır (site sahibi, 28.12.2026), tek kaynak cift-terapisi.html.
+Aile görüşmesi yapılmaz. "Aile danışmanlığı" ve "çift terapisti" yazılmaz. Çift
+ücretleri 1 Ocak 2027'den Temmuz 2027'ye kadar: 50 dk online 4.500, yüz yüze
+6.000 TL; 90 dk online 7.000, yüz yüze 10.000 TL.
 
 Sonradan eklenenler: **EMDR** (eğitim teyit edildi, travma çalışması ve uygun
 vakalarla sınırlı olarak), **Kadıköy** (yüz yüze lokasyonlardan biri olduğu
