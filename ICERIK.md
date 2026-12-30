@@ -60,9 +60,12 @@ eklenmeyenler** ve sebepleri:
   yanıt bekleniyor.
 
 Çift görüşmesi yapılır (site sahibi, 28.12.2026), tek kaynak cift-terapisi.html.
-Aile görüşmesi yapılmaz. "Aile danışmanlığı" ve "çift terapisti" yazılmaz. Çift
-ücretleri 1 Ocak 2027'den Temmuz 2027'ye kadar: 50 dk online 4.500, yüz yüze
-6.000 TL; 90 dk online 7.000, yüz yüze 10.000 TL.
+Aile görüşmesi yapılmaz. "Aile danışmanlığı" ve "çift terapisti" yazılmaz.
+
+Ücretler site sahibinden (28.12.2026), 1 Ocak 2027'den Temmuz
+2027'ye kadar. Bireysel 50 dk: online 4.500, yüz yüze 6.000 TL. Çift 50 dk: online
+4.500, yüz yüze 6.000 TL. Çift 90 dk: online 7.000, yüz yüze 10.000 TL. Eski ücret
+ya da oran gösterilmez.
 
 Sonradan eklenenler: **EMDR** (eğitim teyit edildi, travma çalışması ve uygun
 vakalarla sınırlı olarak), **Kadıköy** (yüz yüze lokasyonlardan biri olduğu

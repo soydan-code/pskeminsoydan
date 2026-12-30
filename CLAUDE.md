@@ -16,7 +16,7 @@ servis eder.
   (23.10.2026; 29.10.2026'dan beri açık adresiyle), `hakkimda.html` (01.11.2026). Her birinde başlığın hemen altında ve
   sayfa sonunda `.cta-satir` (Hemen Ara + WhatsApp) var; telefonda "Hemen Ara" ilk ekranda
   kalmalı. Unvan yalnızca "Psikolog"; "Uzman/Klinik Psikolog" yazılmaz.
-- `cift-terapisi.html`: Hizmet sayfası (28.12.2026), elle yazıldı; metin site sahibinin onayıyla. Çift ücretleri yalnız burada yazılır.
+- `cift-terapisi.html`: Hizmet sayfası (28.12.2026), elle yazıldı; metin site sahibinin onayıyla. Çift ücretleri burada ve ücret sayfasında yazılır.
 - `online-psikolog-nasil-secilir.html` — Bilgi sayfası (09.11.2026), elle yazıldı; metin site sahibinin
   onayıyla; online-terapi.html'den bağlantı 23.11.2026'da eklendi.
 - `psikodinamik-terapi-nedir.html` — Bilgi sayfası (23.11.2026), elle yazıldı; metin site sahibinin onayıyla.
@@ -270,9 +270,10 @@ başlayacak AOT eğitimi başlamadan yazılmaz.
 
 Eğitim kurumları, sertifika adları, üyelikler, seans ücreti, seans süresi,
 görüşme sıklığı, telefon ve adres — bunlar yalnızca site sahibinden geldiğinde
-yazılır. Ücretler site sahibinden (09.11.2026): 31 Aralık 2026'ya kadar yüz yüze
-4.000 TL (önceki 6.000), online 3.000 TL (önceki 4.000; online ücret 28.11.2026'da 2.000 TL'den 3.000 TL'ye güncellendi). Ücret sayfası 09.11.2026'dan
-beri index ve sitemap'te. Eski ve yeni ücret yalnız ücret sayfasında gösterilir.
+yazılır. Ücretler site sahibinden (28.12.2026), 1 Ocak 2027'den Temmuz
+2027'ye kadar. Bireysel 50 dk: online 4.500, yüz yüze 6.000 TL. Çift 50 dk: online
+4.500, yüz yüze 6.000 TL. Çift 90 dk: online 7.000, yüz yüze 10.000 TL. Eski ücret
+ya da oran gösterilmez. Ücret sayfası 09.11.2026'dan beri index ve sitemap'te.
 "İndirim", "kampanya", "promosyon", "ücretsiz" yazılmaz. Ücret değişirse
 `seans-ucretleri.html`, ana sayfa SSS, üç görüşme yeri sayfası ve online sayfanın SSS'si
 ile FAQPage şemaları birlikte güncellenir. Gelene kadar `.todo` sınıfıyla işaretli yer tutucu olarak kalır.
