@@ -1795,7 +1795,7 @@ KONULAR = [
   ilgili=["nisantasi-cinsel-kimlik-ve-yonelim", "nisantasi-sosyal-medya-bagimliligi", "nisantasi-sinav-kaygisi", "nisantasi-kimlik-ve-kendilik", "nisantasi-tikanircasina-yeme"],
  ),
  dict(
-  slug="nisantasi-cinsel-kimlik-ve-yonelim", yayin="2026-10-30", grup="kimlik", ad="Cinsel kimlik ve yönelim", tema_karti="Cinsel kimlik ve yönelim",
+  slug="nisantasi-cinsel-kimlik-ve-yonelim", yayin="2026-10-30", guncelleme="2026-12-31", grup="kimlik", ad="Cinsel kimlik ve yönelim", tema_karti="Cinsel kimlik ve yönelim",
   title="Cinsel Kimlik ve Yönelim | Nişantaşı Psikolog Emin Soydan",
   desc="Nişantaşı'nda cinsel kimlik ve yönelimle ilgili sorular için yargısız, yüz yüze ve online psikolojik destek. Gizlilik, kabul ve süreç.",
   h1="Cinsel Kimlik ve Yönelim: Nişantaşı'nda Yargısız Psikolojik Destek",
@@ -1848,7 +1848,7 @@ KONULAR = [
    ("Yönelimimi değiştirmeye çalışacak mısınız?",
     "Hayır. Cinsel yönelim bir bozukluk değildir ve onu değiştirmeye çalışan yaklaşımlar hem bilimsel olarak geçersiz hem de zararlıdır. Amaç, kendinizle daha barışık ve daha az yalnız hissedebilmenizdir."),
    ("Ailemle konuşmama yardım eder misiniz?",
-    "Çalışmalarım bireyseldir; aile görüşmesi yapmıyorum. Ancak ne zaman, kime ve nasıl açılacağınızı, güvenliğinizi de gözeterek bireysel görüşmelerde birlikte düşünebiliriz."),
+    "Aile görüşmesi yapmıyorum. Ancak ne zaman, kime ve nasıl açılacağınızı, güvenliğinizi de gözeterek bireysel görüşmelerde birlikte düşünebiliriz."),
    ("Gençlerle de çalışıyor musunuz?",
     "Evet, 14 yaş ve üzeri gençlerle bireysel olarak çalışıyorum. Gizliliğin sınırları ilk görüşmede açıkça konuşulur."),
    ("Online görüşebilir miyiz?",

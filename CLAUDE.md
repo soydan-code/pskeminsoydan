@@ -265,7 +265,9 @@ almaz.
 
 Eğitim bilgileri site sahibinden geldi (01.11.2026), tek kaynak hakkimda.html.
 Çift görüşmesi yapılır (site sahibi, 28.12.2026), tek kaynak cift-terapisi.html.
-Aile görüşmesi yapılmaz. "Aile danışmanlığı" ve "çift terapisti" yazılmaz. Çift
+Yetişkinlerle ve 14 yaş üzeri gençlerle bireysel, ayrıca yetişkin çiftlerle çalışılır.
+Aile görüşmesi yapılmaz. Bireysel danışanla sonradan çift görüşmesine geçilmez.
+"Aile danışmanlığı" ve "çift terapisti" yazılmaz. Çift
 ücretleri 1 Ocak 2027'den Temmuz 2027'ye kadar: 50 dk online 4.500, yüz yüze
 6.000 TL; 90 dk online 7.000, yüz yüze 10.000 TL.
 Anka deneyiminde çift terapisi yazılmaz. Kasım 2026'da
